@@ -1,6 +1,6 @@
-# Yang-Jun "Andrew" Joo, Ph.D. - Applied Researcher Portfolio
+# Yang-Jun (Andrew) Joo, Ph.D. - Applied Researcher Portfolio
 
-This is a professional, industry-facing personal portfolio website for **Yang-Jun "Andrew" Joo, Ph.D.** built using Astro, TypeScript, and Tailwind CSS. The website is positioned specifically for roles in **autonomous driving safety, mobility AI, transportation safety analytics, and large-scale mobility data science**.
+This is a professional, industry-facing personal portfolio website for **Yang-Jun (Andrew) Joo, Ph.D.** built using Astro, TypeScript, and Tailwind CSS. The website is positioned specifically for roles in **autonomous driving safety, mobility AI, transportation safety analytics, and large-scale mobility data science**.
 
 ## Tech Stack
 * **Framework:** Astro (Static Site Architecture)

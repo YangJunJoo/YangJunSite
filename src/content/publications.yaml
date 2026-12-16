@@ -27,6 +27,7 @@
         - "AI Safety"
       summary: "Applies conformal prediction to calibrate vision-language models (VLM) for autonomous driving scene question answering, guaranteeing reliable confidence bounds in safety-critical settings."
       industry_relevance: "Provides safety-critical AI systems with calibrated uncertainty estimation, reducing hallucination risks in autonomous vehicle decision-making."
+      link: "https://github.com/YangJunJoo/Context-Aware-Conformal-Prediction-for-VLM-Based-Driving-Scene-QA/blob/main/paper/CACP_manuscript.pdf"
       code_link: "https://github.com/YangJunJoo/Context-Aware-Conformal-Prediction-for-VLM-Based-Driving-Scene-QA"
 
     - title: "MMCAformer: Macro-Micro Cross-Attention Transformer for Traffic Speed Prediction with Microscopic Connected Vehicle Driving Behavior"

@@ -13,6 +13,8 @@
       summary: "Quantifies how driverless vehicle automation changes human risk perception in near-miss scenarios using naturalistic dashcam videos, large-scale surveys, and causal forest modeling."
       industry_relevance: "Helps AV companies and policymakers align autonomous driving behaviors with passenger risk expectations and address public trust in driverless systems."
       link: "https://ieeexplore.ieee.org/document/11841912"
+      code_link: "https://github.com/YangJunJoo/Dashcam-Perceived-Risk-Experiment"
+      data_link: "https://github.com/YangJunJoo/Dashcam-Perceived-Risk-Experiment/tree/main/data/published"
 
     - title: "Context-Aware Conformal Prediction for VLM-Based Driving Scene QA"
       authors: "YJ Joo, Y Kim, SY Park, M Abdel-Aty"
@@ -25,7 +27,7 @@
         - "AI Safety"
       summary: "Applies conformal prediction to calibrate vision-language models (VLM) for autonomous driving scene question answering, guaranteeing reliable confidence bounds in safety-critical settings."
       industry_relevance: "Provides safety-critical AI systems with calibrated uncertainty estimation, reducing hallucination risks in autonomous vehicle decision-making."
-      link: "https://github.com/YangJunJoo/Context-Aware-Conformal-Prediction-for-VLM-Based-Driving-Scene-QA"
+      code_link: "https://github.com/YangJunJoo/Context-Aware-Conformal-Prediction-for-VLM-Based-Driving-Scene-QA"
 
     - title: "MMCAformer: Macro-Micro Cross-Attention Transformer for Traffic Speed Prediction with Microscopic Connected Vehicle Driving Behavior"
       authors: "L Han*, M Abdel-Aty, Y Kim, YJ Joo, Z Islam"
@@ -256,6 +258,7 @@
       summary: "Leverages high-resolution event-data (ATSPM) to model how traffic signal timing adjustments impact rear-end conflict rates at signalized intersections."
       industry_relevance: "Allows city traffic managers to tune signal timings to simultaneously optimize flow and safety."
       link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xPJpVcMAAAAJ&citation_for_view=xPJpVcMAAAAJ:_FxGoFyzp5QC"
+      code_link: "https://github.com/YangJunJoo/citysignal"
 
     - title: "Order dispatching in ride-pooling with walking points search"
       authors: "SY Park, YJ Joo, DK Kim"

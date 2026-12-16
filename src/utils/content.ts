@@ -51,6 +51,8 @@ export interface PublicationItem {
   summary: string;
   industry_relevance: string;
   link?: string;
+  code_link?: string;
+  data_link?: string;
   featured?: boolean;
 }
 

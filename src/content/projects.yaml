@@ -11,7 +11,7 @@
   problem: "Autonomous driving systems need to align with human risk perception in near-miss and safety-critical scenarios to improve passenger trust."
   data: "Naturalistic driving/crash dashcam videos, passenger survey responses, and risk ratings."
   methods: "Surveys, perceived risk modeling, regression models, and statistical comparison between AV and human-driven vehicle scenarios."
-  output: "Completed PI project funded by National Research Foundation of Korea (73.5M KRW), yielding publication manuscripts (under 1st revision at IEEE T-ITS)."
+  output: "Completed PI project funded by National Research Foundation of Korea (73.5M KRW), yielding an accepted paper in IEEE Transactions on Intelligent Transportation Systems."
   industry_relevance: "Enables AV developers to align vehicle behaviors with passenger risk expectations and design trust-building passenger protocols."
 
 - title: "Reliability-Based Risk Assessment Method for Autonomous Driving Using Surrogate Safety Measures"
@@ -41,8 +41,24 @@
   problem: "Urban transportation networks lack proactive indicators that forecast traffic states and systems performance in real time using sparse connected vehicle telemetry."
   data: "High-resolution connected vehicle trajectories, speed grids, and weather data."
   methods: "Spatiotemporal transformers (e.g., MMCAformer), cross-attention fusion, and deep learning for traffic state forecasting."
-  output: "Active research project yielding manuscripts under review at IEEE T-ITS and TRB."
+  output: "Active research project yielding an accepted paper in Transportation Research Part C and manuscripts under revision at IEEE T-ITS and Accident Analysis & Prevention."
   industry_relevance: "Provides traffic management centers and fleet routing systems with highly accurate network-wide traffic and speed predictions."
+
+- title: "Tampa Bay Arterial Signal Timing and Speed Management Planning Study and Demonstration Project"
+  category: "Traffic Safety (Participating)"
+  status: "USDOT FHWA SS4A Grant (2026.06 – Present)"
+  featured: true
+  tags:
+    - "SS4A Grant"
+    - "USDOT FHWA"
+    - "Signal Timing"
+    - "Speed Management"
+    - "Arterial Safety"
+  problem: "High-speed arterial corridors require data-driven signal timing and speed management strategies to reduce severe crashes and improve corridor-wide safety."
+  data: "Arterial traffic signal timing logs, connected vehicle speed trajectories, and corridor crash records."
+  methods: "Signal timing optimization, speed management evaluation, and proactive arterial safety analytics."
+  output: "Active SS4A demonstration project sponsored by the U.S. Department of Transportation Federal Highway Administration Office of Safety."
+  industry_relevance: "Demonstrates direct experience translating federal safety grants into actionable corridor-level signal timing and speed management interventions."
 
 - title: "Prediction of Safety Opportunities Using Automated Traffic Signal Performance Measures"
   category: "Traffic Safety (Participating)"

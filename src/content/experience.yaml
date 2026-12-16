@@ -27,8 +27,15 @@ roles:
       - "Secured and led a KRW 96.1 million Global Ph.D. Fellowship, developing and validating probabilistic AV risk-assessment methods for lane changes, collision avoidance, and driver-level crash risk."
       - "Published peer-reviewed research on autonomous-vehicle risk assessment, probabilistic crash risk, and traffic-conflict analysis."
 
+  - role: "Research Volunteer"
+    institution: "University of California, Berkeley (SafeTREC)"
+    period: "Jul 2019 – Aug 2019"
+    advisor: "Koohong Chung, David Ragland"
+    bullets:
+      - "Collaborated with researchers at the Safe Transportation Research and Education Center (SafeTREC) on traffic safety data analysis and methodology development."
+
 education:
-  - degree: "Ph.D., Civil & Environmental Engineering (Transportation), 2023"
-    institution: "Seoul National University"
-  - degree: "B.S., Civil & Environmental Engineering, 2018"
+  - degree: "Ph.D., Civil & Environmental Engineering (Transportation), 2018 – 2023"
+    institution: "Seoul National University · Thesis: Generalized driving risk assessment on highways for autonomous vehicles using a risk field approach"
+  - degree: "B.S., Civil & Environmental Engineering, 2014 – 2018"
     institution: "Seoul National University"

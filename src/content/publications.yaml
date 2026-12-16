@@ -1,5 +1,19 @@
 - group: "Autonomous Driving, VLM, and AI Safety"
   items:
+    - title: "Driverless Automated Vehicles Change How People Judge Risk in Near-misses"
+      authors: "YJ Joo†*, J Hwang†, M Abdel-Aty"
+      venue: "IEEE Transactions on Intelligent Transportation Systems"
+      year: 2026
+      featured: true
+      tags:
+        - "Autonomous Vehicles"
+        - "Risk Perception"
+        - "Causal Forests"
+        - "Public Trust"
+      summary: "Quantifies how driverless vehicle automation changes human risk perception in near-miss scenarios using naturalistic dashcam videos, large-scale surveys, and causal forest modeling."
+      industry_relevance: "Helps AV companies and policymakers align autonomous driving behaviors with passenger risk expectations and address public trust in driverless systems."
+      link: "https://ieeexplore.ieee.org/document/11841912"
+
     - title: "Context-Aware Conformal Prediction for VLM-Based Driving Scene QA"
       authors: "YJ Joo, Y Kim, SY Park, M Abdel-Aty"
       venue: "ICML Workshop EMM-QA"
@@ -14,8 +28,8 @@
       link: "https://github.com/YangJunJoo/Context-Aware-Conformal-Prediction-for-VLM-Based-Driving-Scene-QA"
 
     - title: "MMCAformer: Macro-Micro Cross-Attention Transformer for Traffic Speed Prediction with Microscopic Connected Vehicle Driving Behavior"
-      authors: "L Han, M Abdel-Aty, Y Kim, YJ Joo, Z Islam"
-      venue: "arXiv preprint arXiv:2602.16730"
+      authors: "L Han*, M Abdel-Aty, Y Kim, YJ Joo, Z Islam"
+      venue: "IEEE Transactions on Intelligent Transportation Systems (Under Revision) · arXiv:2602.16730"
       year: 2026
       tags:
         - "Transformer"
@@ -38,10 +52,10 @@
       industry_relevance: "Enhances the predictive accuracy of insurance risk models and safety analytics tools where severe crashes are historically underrepresented."
       link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xPJpVcMAAAAJ&citation_for_view=xPJpVcMAAAAJ:UebtZRa9Y70C"
 
-    - title: "Predictive Safety-Aware Transmit Rate Control Scheme for Real-Time Proactive Forward Collision Warning System"
-      authors: "YJ Joo, DK Kim, EJ Kim"
-      venue: "Available at SSRN 4927850"
-      year: 2024
+    - title: "Predictive Safety-Aware Transmit Rate Control Scheme for Proactive Forward Collision Warning System"
+      authors: "YJ Joo, DK Kim, EJ Kim*"
+      venue: "Journal of Intelligent Transportation Systems"
+      year: 2026
       tags:
         - "V2X"
         - "Collision Avoidance"
@@ -50,20 +64,41 @@
       industry_relevance: "Improves wireless resource utilization in connected vehicles while ensuring zero safety compromises for real-time safety critical systems."
       link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xPJpVcMAAAAJ&citation_for_view=xPJpVcMAAAAJ:W7OEmFMy1HYC"
 
-    - title: "Are Autonomous Vehicles Perceived as Riskier than Human Drivers?"
-      authors: "YJ Joo, J HWANG, M Abdel-Aty"
-      venue: "Available at SSRN 5437729"
-      year: 2025
+    - title: "Driver-State-Aware Diagnosis of Forward Collision Warnings Using Naturalistic Fleet Video"
+      authors: "YJ Joo*, M Abdel-Aty, U Chun, R Garcia"
+      venue: "IEEE Transactions on Intelligent Vehicles (Under Review)"
+      year: 2026
       tags:
-        - "Autonomous Vehicles"
-        - "Risk Perception"
-        - "Public Trust"
-      summary: "Explores public perception of risk regarding autonomous vehicles vs. human drivers, utilizing empirical survey data to model and quantify perceived risk."
-      industry_relevance: "Helps AV companies and policymakers design trust-building campaigns and address public anxiety regarding AV safety."
-      link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xPJpVcMAAAAJ&citation_for_view=xPJpVcMAAAAJ:roLk4NBRz8UC"
+        - "Forward Collision Warning"
+        - "Driver State"
+        - "Naturalistic Driving Video"
+      summary: "Diagnoses forward collision warning (FCW) effectiveness by integrating driver attention and behavioral state from naturalistic fleet video."
+      industry_relevance: "Helps ADAS and fleet safety teams reduce false alerts and tailor collision warning timing to real-time driver state."
+
+    - title: "Scalable Discovery and Observational Evaluation of Rare Roadway Features with Human-in-the-Loop Vision-Language Models"
+      authors: "U Chun†*, YJ Joo†, M Abdel-Aty, Y Kim"
+      venue: "IEEE Transactions on Intelligent Transportation Systems (Under Review)"
+      year: 2026
+      tags:
+        - "VLM"
+        - "Human-in-the-Loop"
+        - "Roadway Safety"
+      summary: "Uses human-in-the-loop vision-language models to discover and evaluate rare safety-relevant roadway features at scale."
+      industry_relevance: "Accelerates automated roadway safety audits and HD-map feature verification for transportation agencies and AV mapping teams."
 
 - group: "Transportation Safety and Smart Mobility"
   items:
+    - title: "Driver Attention Dynamics and Forward Collision Warning Effectiveness During Perception–Response Processes"
+      authors: "U Chun*, M Abdel-Aty, R Garcia, YJ Joo"
+      venue: "International Journal of Human-Computer Interaction"
+      year: 2026
+      tags:
+        - "Human Factors"
+        - "Forward Collision Warning"
+        - "Driver Attention"
+      summary: "Examines how driver attention dynamics influence perception–response processes and the effectiveness of forward collision warnings."
+      industry_relevance: "Informs human-centered ADAS warning design and driver monitoring system (DMS) integration."
+
     - title: "Micro-level hotspot identification at intersections using traffic conflict analysis"
       authors: "N Park, J Park, YJ Joo, M Abdel-Aty"
       venue: "Accident Analysis & Prevention 220, 108167"
@@ -116,7 +151,6 @@
       authors: "YJ Joo, EJ Kim, DK Kim, PY Park"
       venue: "Analytic methods in accident research 40, 100303"
       year: 2023
-      featured: true
       tags:
         - "Field Theory"
         - "Highway Safety"
@@ -177,8 +211,8 @@
 - group: "Large-Scale Traffic Data and Signal Analytics"
   items:
     - title: "Arterial Network Traffic State Prediction with Connected Vehicle Data: An Abnormality-Aware Spatiotemporal Network"
-      authors: "L Han, M Abdel-Aty, YJ Joo"
-      venue: "arXiv preprint arXiv:2603.04432"
+      authors: "L Han*, M Abdel-Aty, YJ Joo"
+      venue: "Transportation Research Part C (Accepted)"
       year: 2026
       tags:
         - "Connected Vehicles"
@@ -187,6 +221,28 @@
       summary: "Uses connected vehicle telemetry to build a spatiotemporal deep learning model capable of predicting arterial network congestion under non-recurrent anomalies."
       industry_relevance: "Provides advanced traffic routing engines with real-time congestion forecasting during accidents or special events."
       link: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xPJpVcMAAAAJ&citation_for_view=xPJpVcMAAAAJ:MXK_kJrjxJIC"
+
+    - title: "Context-Aware Evaluation of Signal Timing Interventions on Red-Light Running Using High-Resolution Traffic Controller Data"
+      authors: "BMT Anik*, M Abdel-Aty, Z Islam, YJ Joo"
+      venue: "IEEE Transactions on Intelligent Transportation Systems"
+      year: 2026
+      tags:
+        - "ATSPM"
+        - "Signal Timing"
+        - "Red-Light Running"
+      summary: "Evaluates the context-dependent safety impacts of traffic signal timing interventions on red-light running using high-resolution controller event logs."
+      industry_relevance: "Supports DOT traffic engineers in targeting signal retiming strategies to reduce severe intersection violations."
+
+    - title: "Real-Time Arterial Crash Risk Prediction and Interpretation Integrating Connected Vehicle, Signal, and Weather Data"
+      authors: "L Han*, M Abdel-Aty, YJ Joo, S Yang"
+      venue: "Accident Analysis & Prevention (Under Revision)"
+      year: 2026
+      tags:
+        - "Crash Risk Prediction"
+        - "Connected Vehicles"
+        - "Traffic Signals"
+      summary: "Integrates connected vehicle trajectories, traffic signal logs, and weather data for real-time arterial crash risk prediction and interpretation."
+      industry_relevance: "Enables proactive corridor safety monitoring and real-time risk alerts for traffic management centers."
 
     - title: "Evaluating the Effect of Signal Adjustment on Rear-End Conflicts Using High-Resolution Event-Based Data"
       authors: "YJ Joo, M Abdel-Aty, BMTH Anik, Z Islam"

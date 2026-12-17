@@ -14,7 +14,7 @@
       industry_relevance: "Helps AV companies and policymakers align autonomous driving behaviors with passenger risk expectations and address public trust in driverless systems."
       link: "https://ieeexplore.ieee.org/document/11841912"
       code_link: "https://github.com/YangJunJoo/Dashcam-Perceived-Risk-Experiment"
-      data_link: "https://github.com/YangJunJoo/Dashcam-Perceived-Risk-Experiment/tree/main/data/published"
+      data_link: "https://osf.io/xbaq3/"
 
     - title: "Context-Aware Conformal Prediction for VLM-Based Driving Scene QA"
       authors: "YJ Joo, Y Kim, SY Park, M Abdel-Aty"
